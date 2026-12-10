@@ -9,7 +9,7 @@ export const links = {
   award: "https://nursing.jnj.com/notes-on-nursing/nursehack4health-pitch-a-thon-2025-winners",
   dialysisStudy: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10612280/",
   founder:
-    "https://nursing.yale.edu/news/ysn-student-innovates-expand-access-to-lifesaving-kidney-care-ghana",
+    "https://nursing.yale.edu/news/ysn-student-innovates-expand-access-lifesaving-kidney-care-ghana",
   linkedIn: "https://gh.linkedin.com/company/nephrohaven-foundation",
 };
 

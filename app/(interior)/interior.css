@@ -247,9 +247,10 @@
     background-color var(--duration-fast) var(--ease-standard);
 }
 .person-dialog {
-  grid-template-rows: minmax(0, 1fr);
   width: min(52rem, calc(100vw - 2rem - env(safe-area-inset-left) - env(safe-area-inset-right)));
+  height: fit-content;
   max-height: calc(100dvh - 2rem - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  margin: auto;
   overflow: hidden;
   overscroll-behavior: contain;
   border: 0;
@@ -290,7 +291,7 @@
   gap: clamp(1rem, 3vw, 1.75rem);
   align-items: start;
   min-width: 0;
-  min-height: 0;
+  max-height: calc(100dvh - 5rem - env(safe-area-inset-top) - env(safe-area-inset-bottom));
   overflow: auto;
   overscroll-behavior: contain;
 }

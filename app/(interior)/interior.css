@@ -248,9 +248,10 @@
 }
 .person-dialog {
   width: min(52rem, calc(100vw - 2rem - env(safe-area-inset-left) - env(safe-area-inset-right)));
-  height: fit-content;
+  max-width: none;
+  height: max-content;
   max-height: calc(100dvh - 2rem - env(safe-area-inset-top) - env(safe-area-inset-bottom));
-  margin: auto;
+  margin: 0;
   overflow: hidden;
   overscroll-behavior: contain;
   border: 0;
@@ -258,6 +259,7 @@
   padding: clamp(1rem, 2.4vw, 1.5rem);
   background: var(--color-paper);
   color: var(--color-ink);
+  transform: translate(-50%, -50%);
   transform-origin: center;
 }
 .person-dialog::backdrop {
@@ -319,8 +321,24 @@
     background: var(--color-mist);
   }
 }
-.person-dialog[open] {
-  display: grid;
+/* WebKit's dialog:modal pins both block edges, so fit-content stretches to the viewport. */
+dialog.person-dialog[open] {
+  display: block;
+  position: fixed;
+  top: 50%;
+  right: auto;
+  bottom: auto;
+  left: 50%;
+  inset-block-start: 50%;
+  inset-block-end: auto;
+  inset-inline-start: 50%;
+  inset-inline-end: auto;
+  width: min(52rem, calc(100vw - 2rem - env(safe-area-inset-left) - env(safe-area-inset-right)));
+  max-width: none;
+  height: max-content;
+  max-height: calc(100dvh - 2rem - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  margin: 0;
+  overflow: hidden;
 }
 @media (prefers-reduced-motion: no-preference) {
   .person-dialog[open] {
@@ -333,11 +351,11 @@
 @keyframes person-dialog-in {
   from {
     opacity: 0;
-    transform: translateY(0.65rem) scale(0.98);
+    transform: translate(-50%, calc(-50% + 0.65rem)) scale(0.98);
   }
   to {
     opacity: 1;
-    transform: none;
+    transform: translate(-50%, -50%);
   }
 }
 @keyframes person-backdrop-in {

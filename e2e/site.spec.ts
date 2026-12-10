@@ -96,7 +96,29 @@ test("about leadership bio opens from the card", async ({ page }) => {
   await page.getByRole("button", { name: /Bernard Abeiku Mensah/ }).click();
   const dialog = page.getByRole("dialog");
   await expect(dialog).toBeVisible();
-  await expect(dialog.getByText(/Cape Coast Teaching Hospital/)).toBeVisible();
+  await expect(dialog.getByText(/PhD candidate at Yale/)).toBeVisible();
+  await expect(
+    dialog.getByRole("link", { name: "Bernard Abeiku Mensah, MN, RN on LinkedIn" }),
+  ).toHaveAttribute("href", "https://www.linkedin.com/in/bernard-abeiku-mensah-87b222185");
+  await expect(page).toHaveURL(/[?&]person=bernard-mensah$/);
+  await dialog.getByRole("button", { name: "Close" }).click();
+  await expect(dialog).toBeHidden();
+  await expect(page).not.toHaveURL(/person=/);
+});
+
+test("founding team bio opens from a shared link", async ({ page }) => {
+  await page.goto("/about?person=samuel-appiagyei");
+  const dialog = page.getByRole("dialog");
+  await expect(dialog).toBeVisible();
+  await expect(dialog.getByRole("heading", { name: "Dr. Samuel Appiagyei" })).toBeVisible();
+  await expect(dialog.getByRole("img", { name: "Portrait of Dr. Samuel Appiagyei" })).toBeVisible();
+  await expect(dialog.getByText(/Clinical Quality and Community Engagement Lead/)).toBeVisible();
+  const linkedIn = dialog.getByRole("link", { name: "Dr. Samuel Appiagyei on LinkedIn" });
+  await expect(linkedIn).toHaveAttribute(
+    "href",
+    "https://www.linkedin.com/in/samuel-appiagyei-md-9050191a6",
+  );
+  await expect(linkedIn).toHaveAttribute("target", "_blank");
 });
 
 test("faq answer opens from the question", async ({ page }) => {

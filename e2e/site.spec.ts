@@ -106,7 +106,7 @@ test("about leadership bio opens from the card", async ({ page }) => {
   await expect(page).not.toHaveURL(/person=/);
 });
 
-test("founding team bio opens from a shared link", async ({ page }) => {
+test("a shared leadership link opens that biography", async ({ page }) => {
   await page.goto("/about?person=samuel-appiagyei");
   const dialog = page.getByRole("dialog");
   await expect(dialog).toBeVisible();

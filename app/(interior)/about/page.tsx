@@ -42,6 +42,13 @@ const leadership: Person[] = [
     bio: "Bernard Mensah is the founder and project lead of NephroHaven Foundation. He is a registered nurse and PhD candidate at Yale University, with experience in clinical nursing, health equity, chronic disease management, and global health research. At NephroHaven, Bernard leads strategic partnerships, sustainable healthcare initiatives, and the integration of renewable energy and psychosocial support into dialysis care. He is committed to reducing healthcare disparities, addressing the financial burden of kidney disease, and advancing innovative, sustainable, and equitable solutions that improve access to quality kidney care for underserved populations.",
   },
   {
+    id: "faisal-adomako-duku",
+    image: portrait("faisal-adomako-duku.png", 1078, 1459),
+    name: "Faisal Adomako Duku",
+    role: "Co-Founder",
+    bio: "Faisal Adomako Duku is a founding team member of NephroHaven, a Registered Nurse, and a Nursing Instructor at NorQuest College in Edmonton, Canada. Faisal holds a Master of Nursing from the University of Alberta and brings nearly two decades of experience in clinical practice, nursing education, research, and healthcare leadership across Ghana and Canada. At NephroHaven, he supports initiatives that integrate solar energy into dialysis services to reduce operational costs and improve affordability. He is committed to advancing sustainable healthcare solutions and expanding equitable access to affordable, high-quality kidney care, particularly in underserved communities.",
+  },
+  {
     id: "jeanelle-forson",
     image: portrait("jeanelle-forson.webp", 640, 959),
     name: "Jeanelle Forson",
@@ -55,16 +62,6 @@ const leadership: Person[] = [
     role: "Chief Strategy Officer",
     bio: "Brian leads strategy, partnerships, innovation, and long-term planning for NephroHaven.",
   },
-];
-
-const advisory: Person[] = [1, 2, 3].map((slot) => ({
-  id: `advisory-${slot}`,
-  name: "Advisory board member",
-  role: "To be announced",
-  bio: "Biography coming soon.",
-}));
-
-const foundingTeam: Person[] = [
   {
     id: "samuel-appiagyei",
     image: portrait("samuel-appiagyei.jpeg", 896, 1200),
@@ -90,13 +87,6 @@ const foundingTeam: Person[] = [
     bio: "Esther Ansaah Gyebi is Treasurer, Director of Communications, Media & Advocacy, and a founding team member of NephroHaven. She is a Ghanaian and Canadian Registered Nurse with a Master of Nursing in Leadership from the University of Alberta and experience in clinical nursing, healthcare leadership, and health systems development in Ghana and Canada. At NephroHaven, she oversees financial governance and risk management, leads strategic communications and advocacy, and supports clinical quality and community engagement initiatives. She is committed to advancing equitable, accessible, and sustainable kidney care in Ghana.",
   },
   {
-    id: "faisal-adomako-duku",
-    image: portrait("faisal-adomako-duku.png", 1078, 1459),
-    name: "Faisal Adomako Duku",
-    role: "Co-Founder",
-    bio: "Faisal Adomako Duku is a founding team member of NephroHaven, a Registered Nurse, and a Nursing Instructor at NorQuest College in Edmonton, Canada. Faisal holds a Master of Nursing from the University of Alberta and brings nearly two decades of experience in clinical practice, nursing education, research, and healthcare leadership across Ghana and Canada. At NephroHaven, he supports initiatives that integrate solar energy into dialysis services to reduce operational costs and improve affordability. He is committed to advancing sustainable healthcare solutions and expanding equitable access to affordable, high-quality kidney care, particularly in underserved communities.",
-  },
-  {
     id: "frederick-agaaya-adongo",
     image: portrait("frederick-agaaya-adongo.jpeg", 1170, 733),
     name: "Frederick Agaaya Adongo",
@@ -113,6 +103,13 @@ const foundingTeam: Person[] = [
     bio: "Kelvin Fiifi Ocran is a creative and communications professional and a team member of NephroHaven Foundation. He is a Communication Design graduate with experience in graphic design, digital communication, visual storytelling, and creative strategy. At NephroHaven, Kelvin supports the organisation’s branding, communications, and digital storytelling initiatives, helping translate its mission into compelling visual and digital experiences. He is passionate about using creativity, communication, and innovation to raise awareness, strengthen health advocacy, and improve access to quality kidney care, particularly in underserved communities across Africa.",
   },
 ];
+
+const advisory: Person[] = [1, 2, 3].map((slot) => ({
+  id: `advisory-${slot}`,
+  name: "Advisory board member",
+  role: "To be announced",
+  bio: "Biography coming soon.",
+}));
 
 export default function AboutPage() {
   return (
@@ -209,25 +206,6 @@ export default function AboutPage() {
               </div>
             ))}
           </dl>
-        </div>
-      </section>
-
-      <section className="editorial-chapter">
-        <div className="shell">
-          <div className="editorial-prose">
-            <h2>Our founding team</h2>
-            <p>
-              Our founding team brings together experience in clinical care, nursing research,
-              public health, biomedical engineering, and law.
-            </p>
-          </div>
-          <ul className="person-grid">
-            {foundingTeam.map((person) => (
-              <li key={person.id}>
-                <PersonCard person={person} />
-              </li>
-            ))}
-          </ul>
         </div>
       </section>
 

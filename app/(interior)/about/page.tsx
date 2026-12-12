@@ -28,8 +28,13 @@ const principles = [
   },
 ];
 
-function portrait(file: string, width: number, height: number): PersonPortrait {
-  return { src: `/images/leadership/${file}`, width, height };
+function portrait(
+  file: string,
+  width: number,
+  height: number,
+  folder = "leadership",
+): PersonPortrait {
+  return { src: `/images/${folder}/${file}`, width, height };
 }
 
 const leadership: Person[] = [
@@ -37,7 +42,7 @@ const leadership: Person[] = [
     id: "bernard-mensah",
     image: portrait("bernard-mensah.webp", 640, 895),
     name: "Bernard Abeiku Mensah, MN, RN",
-    role: "Founder and President",
+    role: "Founder & Chief Executive Officer",
     linkedin: "https://www.linkedin.com/in/bernard-abeiku-mensah-87b222185",
     bio: "Bernard Mensah is the founder and project lead of NephroHaven Foundation. He is a registered nurse and PhD candidate at Yale University, with experience in clinical nursing, health equity, chronic disease management, and global health research. At NephroHaven, Bernard leads strategic partnerships, sustainable healthcare initiatives, and the integration of renewable energy and psychosocial support into dialysis care. He is committed to reducing healthcare disparities, addressing the financial burden of kidney disease, and advancing innovative, sustainable, and equitable solutions that improve access to quality kidney care for underserved populations.",
   },
@@ -45,7 +50,7 @@ const leadership: Person[] = [
     id: "faisal-adomako-duku",
     image: portrait("faisal-adomako-duku.png", 1078, 1459),
     name: "Faisal Adomako Duku",
-    role: "Co-Founder",
+    role: "Director, Operations & Implementation Support",
     bio: "Faisal Adomako Duku is a founding team member of NephroHaven, a Registered Nurse, and a Nursing Instructor at NorQuest College in Edmonton, Canada. Faisal holds a Master of Nursing from the University of Alberta and brings nearly two decades of experience in clinical practice, nursing education, research, and healthcare leadership across Ghana and Canada. At NephroHaven, he supports initiatives that integrate solar energy into dialysis services to reduce operational costs and improve affordability. He is committed to advancing sustainable healthcare solutions and expanding equitable access to affordable, high-quality kidney care, particularly in underserved communities.",
   },
   {
@@ -60,7 +65,7 @@ const leadership: Person[] = [
     image: portrait("brian-fleischer.webp", 1080, 864),
     name: "Brian Amu Fleischer, MD",
     role: "Chief Strategy Officer",
-    bio: "Brian leads strategy, partnerships, innovation, and long-term planning for NephroHaven.",
+    bio: "Dr. Brian Fleischer is a Ghanaian physician and internal medicine–primary care resident at Yale. As Chief Strategy Officer, he shapes long-term strategy, builds partnerships, and helps bring new ideas into practice. His vision is for people across Ghana to have access to affordable kidney care, from early detection and prevention to dialysis and mental health support. He also serves as president of Akomapa Health Foundation, where he works with universities and local health teams to strengthen chronic disease prevention and care in underserved communities.",
   },
   {
     id: "samuel-appiagyei",
@@ -94,22 +99,45 @@ const leadership: Person[] = [
     linkedin: "https://www.linkedin.com/in/frederickagaaya",
     bio: "Frederick Agaaya Adongo is the Director of Legal and Compliance and a founding team member of NephroHaven. He is a lawyer and a Doctor of the Science of Law (JSD) Candidate at Yale Law School. At NephroHaven, he provides legal and compliance leadership, helping ensure that the organization operates responsibly and effectively in pursuit of its objectives. Agaaya is passionate about contributing to initiatives that strengthen healthcare delivery and is committed to supporting NephroHaven’s mission of improving access to quality and accessible kidney care.",
   },
-  {
-    id: "kelvin-fiifi-ocran",
-    image: portrait("kelvin-fiifi-ocran.jpeg", 432, 432),
-    name: "Kelvin Fiifi Ocran",
-    role: "Media Lead",
-    linkedin: "https://www.linkedin.com/in/kelvin-ocran",
-    bio: "Kelvin Fiifi Ocran is a creative and communications professional and a team member of NephroHaven Foundation. He is a Communication Design graduate with experience in graphic design, digital communication, visual storytelling, and creative strategy. At NephroHaven, Kelvin supports the organisation’s branding, communications, and digital storytelling initiatives, helping translate its mission into compelling visual and digital experiences. He is passionate about using creativity, communication, and innovation to raise awareness, strengthen health advocacy, and improve access to quality kidney care, particularly in underserved communities across Africa.",
-  },
 ];
 
-const advisory: Person[] = [1, 2, 3].map((slot) => ({
-  id: `advisory-${slot}`,
-  name: "Advisory board member",
-  role: "To be announced",
-  bio: "Biography coming soon.",
-}));
+const advisory: Person[] = [
+  {
+    id: "laron-nelson",
+    image: portrait("laron-nelson.jpg", 1086, 724, "advisory-board"),
+    name: "Prof. LaRon E. Nelson, PhD",
+    role: "Independence Foundation Professor of Nursing, Yale University, USA",
+    bio: "Expertise in global health, research, and implementation science. He advises on designing, piloting, and scaling NephroHaven’s nurse-led dialysis and chronic care models, supports partnerships with academic institutions and global health funders, and helps position the foundation as an equity-focused model of kidney care.",
+  },
+  {
+    id: "yvonne-commodore-mensah",
+    image: portrait("yvonne-commodore-mensah.jpg", 800, 1100, "advisory-board"),
+    name: "Prof. Yvonne Commodore-Mensah, PhD",
+    role: "Professor and Associate Dean for Research, Johns Hopkins School of Nursing, USA",
+    bio: "Expertise in cardiovascular health, global health, and health equity. She uses Ghana-based networks to build partnerships with hospitals, universities, and policymakers, advises on designing, piloting, and scaling nurse-led dialysis, and supports engagement with Ghana-based noncommunicable-disease and advocacy coalitions.",
+  },
+  {
+    id: "afua-adutwumwaa-yorke",
+    image: portrait("afua-adutwumwaa-yorke.jpg", 800, 800, "advisory-board"),
+    name: "Afua Adutwumwaa Yorke, PhD",
+    role: "Assistant Professor of Medical Physics, University of Washington, USA",
+    bio: "Expertise in medical physics, healthcare technology, and innovation. She advises on digital health models for dialysis patients, guides technology choices that are affordable and appropriate for Ghana, and helps build partnerships with health-tech initiatives and innovation hubs in Africa.",
+  },
+  {
+    id: "charlene-beckie",
+    image: portrait("charlene-beckie.jpg", 400, 599, "advisory-board"),
+    name: "Charlene Beckie, MEng",
+    role: "Chief Executive Officer, Clem Geo-Energy Corp., Canada",
+    bio: "Expertise in renewable energy, solar technology, and sustainability. She advises on solar and hybrid energy systems for dialysis hubs, including vendor selection, system sizing, maintenance planning, and cost modelling, and helps build partnerships with renewable energy firms and climate and energy funders.",
+  },
+  {
+    id: "ato-dadzie",
+    image: portrait("lawyer-ato-dadzie.jpg", 1067, 1600, "advisory-board"),
+    name: "Ato Dadzie",
+    role: "Legal Practitioner, Ghana",
+    bio: "Expertise in law, governance, and regulatory affairs.",
+  },
+];
 
 export default function AboutPage() {
   return (

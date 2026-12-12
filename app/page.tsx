@@ -137,9 +137,9 @@ export default function Home() {
               <article className="evidence-card evidence-founder">
                 <h3>Built from frontline experience</h3>
                 <p>
-                  Founder and President Bernard Abeiku Mensah saw families struggle to access
-                  dialysis while working as a community nurse at Cape Coast Teaching Hospital. He is
-                  pursuing a PhD in Nursing at Yale University.
+                  Founder and Chief Executive Officer Bernard Abeiku Mensah saw families struggle to
+                  access dialysis while working as a community nurse at Cape Coast Teaching
+                  Hospital. He is pursuing a PhD in Nursing at Yale University.
                 </p>
                 <a className="text-link" href={links.founder}>
                   Read Bernard’s story <Arrow external />

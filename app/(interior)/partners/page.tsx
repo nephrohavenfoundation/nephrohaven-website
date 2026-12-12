@@ -98,13 +98,6 @@ const partners: {
     logo: { src: "/images/sonsiel-logo.webp", width: 454, height: 148 },
   },
   {
-    title: "Yale",
-    copy: "Bernard Abeiku Mensah is a doctoral student at Yale School of Nursing.",
-    href: links.founder,
-    label: "Read the Yale profile",
-    logo: { src: "/images/yale-university-logo.webp", width: 554, height: 451 },
-  },
-  {
     title: "Ghana Health Service",
     logo: { src: "/images/ghs-official-logo.png", width: 1893, height: 2529 },
   },

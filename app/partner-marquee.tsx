@@ -53,13 +53,6 @@ const partners: {
     height: 567,
   },
   {
-    name: "Yale",
-    href: links.founder,
-    image: "yale-logo-white.png",
-    width: 748,
-    height: 324,
-  },
-  {
     name: "Ghana Health Service",
     href: "/partners",
     image: "ghs-official-logo.png",

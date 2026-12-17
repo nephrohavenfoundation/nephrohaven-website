@@ -403,7 +403,8 @@ svg {
 .partner-logo[data-plate="light"] {
   background: var(--color-paper);
 }
-.partner-logo[data-plate="light"] img {
+.partner-logo[data-plate="light"] img,
+.partner-logo img[data-blend="normal"] {
   mix-blend-mode: normal;
 }
 /* Square source with the mark in the center band. */

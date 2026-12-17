@@ -47,13 +47,6 @@ const leadership: Person[] = [
     bio: "Bernard Mensah is the founder and project lead of NephroHaven Foundation. He is a registered nurse and PhD candidate at Yale University, with experience in clinical nursing, health equity, chronic disease management, and global health research. At NephroHaven, Bernard leads strategic partnerships, sustainable healthcare initiatives, and the integration of renewable energy and psychosocial support into dialysis care. He is committed to reducing healthcare disparities, addressing the financial burden of kidney disease, and advancing innovative, sustainable, and equitable solutions that improve access to quality kidney care for underserved populations.",
   },
   {
-    id: "faisal-adomako-duku",
-    image: portrait("faisal-adomako-duku.png", 1078, 1459),
-    name: "Faisal Adomako Duku",
-    role: "Director, Operations & Implementation Support",
-    bio: "Faisal Adomako Duku is a founding team member of NephroHaven, a Registered Nurse, and a Nursing Instructor at NorQuest College in Edmonton, Canada. Faisal holds a Master of Nursing from the University of Alberta and brings nearly two decades of experience in clinical practice, nursing education, research, and healthcare leadership across Ghana and Canada. At NephroHaven, he supports initiatives that integrate solar energy into dialysis services to reduce operational costs and improve affordability. He is committed to advancing sustainable healthcare solutions and expanding equitable access to affordable, high-quality kidney care, particularly in underserved communities.",
-  },
-  {
     id: "jeanelle-forson",
     image: portrait("jeanelle-forson.webp", 640, 959),
     name: "Jeanelle Forson",
@@ -76,8 +69,15 @@ const leadership: Person[] = [
     bio: "Dr. Samuel Appiagyei is Director of Programs, Clinical Quality and Community Engagement Lead, and Country Manager at NephroHaven. He is a medical doctor with a background in nursing and experience in clinical care, healthcare delivery, and hospital operations. At NephroHaven, he leads program implementation, clinical quality initiatives, and community engagement while overseeing country-level operations. He is committed to improving access to affordable, sustainable, and quality kidney care through innovative healthcare solutions, strategic partnerships, and community-centred initiatives.",
   },
   {
+    id: "faisal-adomako-duku",
+    image: portrait("faisal-adomako-duku.png", 1078, 1459),
+    name: "Faisal Adomako Duku",
+    role: "Director, Operations & Implementation Support",
+    bio: "Faisal Adomako Duku is a founding team member of NephroHaven, a Registered Nurse, and a Nursing Instructor at NorQuest College in Edmonton, Canada. Faisal holds a Master of Nursing from the University of Alberta and brings nearly two decades of experience in clinical practice, nursing education, research, and healthcare leadership across Ghana and Canada. At NephroHaven, he supports initiatives that integrate solar energy into dialysis services to reduce operational costs and improve affordability. He is committed to advancing sustainable healthcare solutions and expanding equitable access to affordable, high-quality kidney care, particularly in underserved communities.",
+  },
+  {
     id: "bernard-frempong",
-    image: portrait("bernard-frempong.png", 1085, 1450),
+    image: portrait("bernard-frempong.jpg", 2048, 1360),
     name: "Bernard Frempong",
     role: "Director, Partnerships, Fundraising & External Relations",
     linkedin: "https://www.linkedin.com/in/bernardfrempong",
@@ -102,6 +102,13 @@ const leadership: Person[] = [
 ];
 
 const advisory: Person[] = [
+  {
+    id: "ato-dadzie",
+    image: portrait("lawyer-ato-dadzie.jpg", 1067, 1600, "advisory-board"),
+    name: "Ato Dadzie",
+    role: "Legal Practitioner, Ghana",
+    bio: "Expertise in law, governance, and regulatory affairs.",
+  },
   {
     id: "laron-nelson",
     image: portrait("laron-nelson.jpg", 1086, 724, "advisory-board"),
@@ -129,13 +136,6 @@ const advisory: Person[] = [
     name: "Charlene Beckie, MEng",
     role: "Chief Executive Officer, Clem Geo-Energy Corp., Canada",
     bio: "Expertise in renewable energy, solar technology, and sustainability. She advises on solar and hybrid energy systems for dialysis hubs, including vendor selection, system sizing, maintenance planning, and cost modelling, and helps build partnerships with renewable energy firms and climate and energy funders.",
-  },
-  {
-    id: "ato-dadzie",
-    image: portrait("lawyer-ato-dadzie.jpg", 1067, 1600, "advisory-board"),
-    name: "Ato Dadzie",
-    role: "Legal Practitioner, Ghana",
-    bio: "Expertise in law, governance, and regulatory affairs.",
   },
 ];
 

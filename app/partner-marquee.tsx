@@ -8,6 +8,7 @@ const partners: {
   height: number;
   fit?: "cover";
   plate?: "light";
+  blend?: "normal";
 }[] = [
   {
     name: "Trust Premium Hospital",
@@ -33,10 +34,10 @@ const partners: {
   {
     name: "Johnson & Johnson",
     href: links.award,
-    image: "johnson-johnson-logo-black-and-white.png",
-    width: 2400,
-    height: 2400,
-    fit: "cover",
+    image: "johnson-and-johnson-vertical-logo.png",
+    width: 1000,
+    height: 373,
+    blend: "normal",
   },
   {
     name: "Microsoft",
@@ -73,7 +74,7 @@ export function PartnerMarquee() {
               key={String(duplicate)}
               aria-hidden={duplicate || undefined}
             >
-              {partners.map(({ name, href, image, width, height, fit, plate }) => (
+              {partners.map(({ name, href, image, width, height, fit, plate, blend }) => (
                 <a
                   key={name}
                   className="partner-logo"
@@ -87,6 +88,7 @@ export function PartnerMarquee() {
                     height={height}
                     alt={duplicate ? "" : name}
                     data-fit={fit}
+                    data-blend={blend}
                   />
                 </a>
               ))}

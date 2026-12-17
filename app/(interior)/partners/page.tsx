@@ -81,7 +81,7 @@ const partners: {
     copy: awardLine,
     href: links.award,
     label: "Read about the award",
-    logo: { src: "/images/johnson-johnson-logo.png", width: 2400, height: 2400, fit: "cover" },
+    logo: { src: "/images/johnson-and-johnson-vertical-logo.png", width: 1000, height: 373 },
   },
   {
     title: "Microsoft",
